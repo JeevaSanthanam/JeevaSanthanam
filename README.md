@@ -16,7 +16,7 @@
 
 # About Me
 
-Hey! I'm **Jeeva Santhanam**, a 22-year-old Full Stack Developer from India.
+Hey! I'm **Jeeva Santhanam**, a 14-year-old Full Stack Developer from India.
 
 I'm a developer with 2 years of experience in programming, scripting and software development.
 
@@ -27,7 +27,7 @@ I enjoy building software, developing websites, creating Discord bots and workin
 | Information | Details |
 |---|---|
 | Name | Jeeva Santhanam |
-| Age | 22 |
+| Age | 14 |
 | Country | India |
 | Profession | Full Stack Developer |
 | Experience | 2+ Years |
