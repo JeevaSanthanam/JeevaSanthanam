@@ -33,8 +33,8 @@ I enjoy turning ideas into functional projects and continuously improving my dev
 | Country | India |
 | Profession | Full Stack Developer |
 | Experience | 2 Years |
-| Main Language | JavaScript |
-| Other Languages | Python, HTML, CSS |
+| Main Language | Python |
+| Other Languages | JavaScript, HTML, CSS |
 | Interests | Software Development, Web Development, Minecraft & Discord |
 
 ### My Developer Journey
@@ -211,7 +211,7 @@ More projects coming soon.
 <img src="https://img.shields.io/badge/Instagram-jeeva1758__-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
 
-<a href="YOUR_WEBSITE">
+<a href="Coming Soon!">
 <img src="https://img.shields.io/badge/Website-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
