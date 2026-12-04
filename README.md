@@ -31,8 +31,8 @@ I enjoy building software, developing websites, creating Discord bots and workin
 | Country | India |
 | Profession | Full Stack Developer |
 | Experience | 2+ Years |
-| Main Language | JavaScript |
-| Other Languages | Python, HTML, CSS |
+| Main Language | Python |
+| Other Languages | JavaScript, HTML, CSS |
 | Interests | Software Development, Minecraft & Discord |
 
 ### What I Do
