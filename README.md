@@ -188,8 +188,8 @@ I work on different types of development projects, including:
 
 ### Website
 
-<a href="https://lux-sec.lol">
-<img src="https://img.shields.io/badge/Website-lux--sec.lol-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<a href="https://jeeva-dev.xnetsite.xyz/">
+<img src="https://img.shields.io/badge/Website-jeeva-dev.xnetsite.xyz-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
 ### GitHub
